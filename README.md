@@ -119,6 +119,8 @@ The Nablarch Framework consists of features organized into many modules. These m
 | [sql-executor](https://github.com/nablarch/sql-executor)                                                           | SQL Executor tools                                         |
 | [nablarch-openapi-generator](https://github.com/nablarch/nablarch-openapi-generator)                               | OpenAPI Generator for Nablarch                             |
 | [nablarch-testing](https://github.com/nablarch/nablarch-testing)                                                   | Application testing                                        |
+| [nablarch-testing-yaml](https://github.com/nablarch/nablarch-testing-yaml)                                         | YAML test data parser for application testing              |
+| [nablarch-testing-converter](https://github.com/nablarch/nablarch-testing-converter)                               | Test data converter between Excel and YAML                 |
 | [nablarch-testing-jetty12](https://github.com/nablarch/nablarch-testing-jetty12)                                   | Application testing with jetty12                           |
 | [nablarch-testing-rest](https://github.com/nablarch/nablarch-testing-rest)                                         | Application testing for RESTful web service                |
 | [nablarch-testing-junit5](https://github.com/nablarch/nablarch-testing-junit5)                                     | Extensions for using the JUnit5 in the application testing |
